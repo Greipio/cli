@@ -1,9 +1,5 @@
-const {
-  sendGetRequest,
-  formatJsonForPrint,
-  isApiSuccess,
-} = require("../../lib/utils");
-const { program } = require("commander");
+import { sendGetRequest, formatJsonForPrint, isApiSuccess } from "../../lib/utils.js";
+import { program } from "commander";
 
 const Phone = (phone, country, data) => {
   const { dev, format } = data;
@@ -43,4 +39,4 @@ const Phone = (phone, country, data) => {
     });
 };
 
-module.exports = Phone;
+export default Phone;

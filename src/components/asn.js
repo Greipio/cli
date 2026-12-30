@@ -1,9 +1,5 @@
-const {
-  sendGetRequest,
-  formatJsonForPrint,
-  isApiSuccess,
-} = require("../../lib/utils");
-const { program } = require("commander");
+import { sendGetRequest, formatJsonForPrint, isApiSuccess } from "../../lib/utils.js";
+import { program } from "commander";
 
 const ASN = (asn, data) => {
   const { dev, format } = data;
@@ -32,4 +28,4 @@ const ASN = (asn, data) => {
     });
 };
 
-module.exports = ASN;
+export default ASN;

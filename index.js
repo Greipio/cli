@@ -1,29 +1,32 @@
 #!/usr/bin/env node
 /* eslint-disable comma-dangle */
 
-const process = require("process");
-const { program, Option } = require("commander");
-const Token = require("./src/token");
-const { setToken } = require("./lib/utils");
-const {
+import process from "node:process";
+import fs from "node:fs";
+import { program, Option } from "commander";
+import Token from "./src/token.js";
+import { setToken } from "./lib/utils.js";
+import {
   defaultColor,
   redColor,
   greenColor,
   defaultFormat,
   purpleColor,
   yellowColor,
-} = require("./lib/variables");
-const Me = require("./src/components/me");
-const Lookup = require("./src/components/lookup");
-const Threats = require("./src/components/threats");
-const Country = require("./src/components/country");
-const ASN = require("./src/components/asn");
-const BIN = require("./src/components/bin");
-const IBAN = require("./src/components/iban");
-const Email = require("./src/components/email");
-const Phone = require("./src/components/phone");
-const Profanity = require("./src/components/profanity");
-const pjson = require("./package.json");
+} from "./lib/variables.js";
+import Me from "./src/components/me.js";
+import Lookup from "./src/components/lookup.js";
+import Threats from "./src/components/threats.js";
+import Country from "./src/components/country.js";
+import ASN from "./src/components/asn.js";
+import BIN from "./src/components/bin.js";
+import IBAN from "./src/components/iban.js";
+import Email from "./src/components/email.js";
+import Phone from "./src/components/phone.js";
+import Profanity from "./src/components/profanity.js";
+const pjson = JSON.parse(
+  fs.readFileSync(new URL("./package.json", import.meta.url), "utf8")
+);
 
 // Configure the output
 program.configureOutput({

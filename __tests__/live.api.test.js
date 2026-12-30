@@ -1,9 +1,10 @@
-const fs = require("fs");
-const {
+import fs from "node:fs";
+import { beforeAll, describe, expect, test } from "@jest/globals";
+import {
   sendGetRequest,
   sendPostRequest,
   isApiSuccess,
-} = require("../lib/utils");
+} from "../lib/utils.js";
 
 const TOKEN = process.env.GREIP_TOKEN || "";
 

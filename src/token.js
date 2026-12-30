@@ -1,6 +1,6 @@
-const { getToken } = require("../lib/utils");
-const { defaultColor, purpleColor } = require("../lib/variables");
-const { program } = require("commander");
+import { getToken } from "../lib/utils.js";
+import { defaultColor, purpleColor } from "../lib/variables.js";
+import { program } from "commander";
 
 /**
  * Token validation function
@@ -27,4 +27,4 @@ const Token = async (callback = () => {}) => {
   }
 };
 
-module.exports = Token;
+export default Token;
