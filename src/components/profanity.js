@@ -1,9 +1,5 @@
-const {
-  sendPostRequest,
-  formatJsonForPrint,
-  isApiSuccess,
-} = require("../../lib/utils");
-const { program } = require("commander");
+import { sendPostRequest, formatJsonForPrint, isApiSuccess } from "../../lib/utils.js";
+import { program } from "commander";
 
 const Profanity = (text, data) => {
   const { dev, format } = data;
@@ -40,4 +36,4 @@ const Profanity = (text, data) => {
     });
 };
 
-module.exports = Profanity;
+export default Profanity;

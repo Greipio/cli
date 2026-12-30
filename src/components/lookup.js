@@ -1,9 +1,5 @@
-const {
-  sendGetRequest,
-  formatJsonForPrint,
-  isApiSuccess,
-} = require("../../lib/utils");
-const { program } = require("commander");
+import { sendGetRequest, formatJsonForPrint, isApiSuccess } from "../../lib/utils.js";
+import { program } from "commander";
 
 /**
  * IP lookup function
@@ -56,4 +52,4 @@ const Lookup = (ip, data) => {
     });
 };
 
-module.exports = Lookup;
+export default Lookup;

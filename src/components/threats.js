@@ -1,9 +1,5 @@
-const {
-  sendGetRequest,
-  formatJsonForPrint,
-  isApiSuccess,
-} = require("../../lib/utils");
-const { program } = require("commander");
+import { sendGetRequest, formatJsonForPrint, isApiSuccess } from "../../lib/utils.js";
+import { program } from "commander";
 
 /**
  * IP threats function
@@ -39,4 +35,4 @@ const Threats = (ip, data) => {
     });
 };
 
-module.exports = Threats;
+export default Threats;

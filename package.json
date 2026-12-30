@@ -24,12 +24,13 @@
   ],
   "license": "Apache-2.0",
   "main": "index.js",
+  "type": "module",
   "bin": {
     "ggip": "./index.js"
   },
   "preferGlobal": true,
   "scripts": {
-    "test": "jest",
+    "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js",
     "pretest": "eslint .",
     "lint": "eslint ."
   },
@@ -48,5 +49,8 @@
     "eslint-plugin-import": "^2.29.1",
     "eslint-plugin-n": "^16.6.2",
     "eslint-plugin-promise": "^6.1.1"
+  },
+  "engines": {
+    "node": ">=22.12.0"
   }
 }
